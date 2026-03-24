@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Playfair Display";
+  src: url("/assets/fonts/PlayfairDisplay.woff2") format("woff2");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/assets/fonts/PlusJakartaSans.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+    /* White luxury gold theme */
+    --background: 0.98 0.003 80;
+    --foreground: 0.15 0.01 250;
+    --card: 1.0 0 0;
+    --card-foreground: 0.15 0.01 250;
+    --popover: 1.0 0 0;
+    --popover-foreground: 0.15 0.01 250;
+    --primary: 0.68 0.12 72;
+    --primary-foreground: 1.0 0 0;
+    --secondary: 0.95 0.006 80;
+    --secondary-foreground: 0.15 0.01 250;
+    --muted: 0.94 0.006 80;
+    --muted-foreground: 0.5 0.015 240;
+    --accent: 0.68 0.12 72;
+    --accent-foreground: 1.0 0 0;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    --border: 0.88 0.012 80;
+    --input: 0.88 0.012 80;
+    --ring: 0.68 0.12 72;
+    --chart-1: 0.68 0.12 72;
+    --chart-2: 0.55 0.08 240;
+    --chart-3: 0.5 0.07 180;
+    --chart-4: 0.65 0.12 60;
+    --chart-5: 0.45 0.08 300;
+    --sidebar: 0.96 0.005 80;
+    --sidebar-foreground: 0.15 0.01 250;
+    --sidebar-primary: 0.68 0.12 72;
+    --sidebar-primary-foreground: 1.0 0 0;
+    --sidebar-accent: 0.94 0.006 80;
+    --sidebar-accent-foreground: 0.15 0.01 250;
+    --sidebar-border: 0.88 0.012 80;
+    --sidebar-ring: 0.68 0.12 72;
+    --gold: 0.68 0.12 72;
+    --gold-light: 0.76 0.1 75;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Plus Jakarta Sans", sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: "Playfair Display", serif;
+  }
+}
+
+@layer utilities {
+  .text-gold {
+    color: oklch(var(--gold));
+  }
+  .bg-gold {
+    background-color: oklch(var(--gold));
+  }
+  .fill-gold {
+    fill: oklch(var(--gold));
+  }
+  .border-gold {
+    border-color: oklch(var(--gold));
+  }
+  .ring-gold {
+    --tw-ring-color: oklch(var(--gold));
+  }
+  .text-gold-light {
+    color: oklch(var(--gold-light));
+  }
+  .bg-gold-light {
+    background-color: oklch(var(--gold-light));
+  }
+}
